@@ -16,9 +16,9 @@ FILES (run in this order)
                          aggregates, GROUP BY/HAVING, all joins,
                          subqueries, UNION/INTERSECT/MINUS, views
 
- Project_Report_Rare_Book_Archive.pdf / .docx   final report (40 pages)
- ER_Diagram.png                                 ER diagram image
- _build\                                        scripts that generate the report
+ ER_Diagram.png                  ER diagram (Chen notation)
+ ER_Diagram_Chen_Labeled.png     Chen diagram with PK / FK labels
+ ER_Diagram_CrowsFoot.png        ER diagram (crow's-foot notation, tables)
 
 HOW TO RUN IN MYSQL WORKBENCH
 -----------------------------

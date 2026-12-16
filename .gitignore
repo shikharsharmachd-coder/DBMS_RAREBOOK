@@ -1,6 +1,9 @@
-# Dependencies and generated files
-_build/node_modules/
-_build/pages/
+# Kept on this computer only, not on GitHub
+_build/
+Viva_Guide.md
+Rare_Book_Archive_Presentation.pptx
+Project_Report_Rare_Book_Archive.docx
+Project_Report_Rare_Book_Archive.pdf
 
 # Office lock files
 ~$*
