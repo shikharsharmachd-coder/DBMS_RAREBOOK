@@ -1,0 +1,6 @@
+# Dependencies and generated files
+_build/node_modules/
+_build/pages/
+
+# Office lock files
+~$*
